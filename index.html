@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cybersecurity | Samuel Azoriwu</title>
+<title>Samuel Azoriwu | Cybersecurity & GRC</title>
 
 <style>
 * { box-sizing: border-box; }
@@ -12,109 +12,255 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #eef2f7;
-  color: #202b38;
-  line-height: 1.8;
+  background: #edf3f9;
+  color: #26384d;
+  line-height: 1.7;
 }
 
 header {
-  background: #071b33;
-  color: white;
-  padding: 24px 8%;
-  border-bottom: 4px solid #1688d4;
+  background: #06172c;
+  padding: 22px 7%;
+  border-bottom: 5px solid #1688d4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
 }
 
-header h1 {
-  margin: 0 0 15px;
-  font-size: 27px;
+.logo {
+  color: white;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 17px;
 }
 
 nav a {
   color: #ffffff;
   text-decoration: none;
-  margin-right: 20px;
   font-size: 14px;
   font-weight: bold;
-  display: inline-block;
-  margin-bottom: 8px;
 }
 
-nav a:hover {
-  color: #53c8ff;
-}
+nav a:hover { color: #59caff; }
 
 .hero {
-  background: linear-gradient(120deg, #071b33, #075b91);
+  background: linear-gradient(120deg, #04152b, #075b91, #087fc0);
   color: white;
   padding: 75px 8%;
 }
 
+.hero-inner {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+  flex-wrap: wrap;
+}
+
+.hero-text { flex: 1; min-width: 280px; }
+
+.eyebrow {
+  color: #71d1ff;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: 43px;
+  line-height: 1.2;
+  margin: 15px 0;
+}
+
 .hero h2 {
-  font-size: 38px;
+  color: #d7efff;
+  font-size: 23px;
+  font-weight: normal;
   margin: 0 0 15px;
 }
 
 .hero p {
-  max-width: 750px;
-  font-size: 18px;
-  color: #e5f3ff;
+  color: #ffffff;
+  font-size: 17px;
+  max-width: 650px;
+}
+
+.profile-photo {
+  width: 235px;
+  height: 235px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  border: 6px solid #ffffff;
+  box-shadow: 0 8px 30px rgba(0,0,0,.3);
+  background: #dcecff;
 }
 
 main {
-  max-width: 1050px;
-  margin: 45px auto;
+  max-width: 1100px;
+  margin: 50px auto;
   padding: 0 22px;
 }
 
 section {
-  background: #ffffff;
-  padding: 30px;
-  margin-bottom: 28px;
-  border-radius: 8px;
-  border-left: 5px solid #0879bd;
-  box-shadow: 0 4px 14px rgba(7,27,51,0.09);
+  background: white;
+  padding: 32px;
+  margin-bottom: 30px;
+  border-radius: 13px;
+  border: 1px solid #cfdeec;
+  border-left: 6px solid #078bd1;
+  box-shadow: 0 7px 22px rgba(4,35,66,.09);
 }
 
-h2, h3 {
-  color: #092d50;
-}
-
-h2 {
+section h2 {
+  color: #082e50;
+  font-size: 26px;
   margin-top: 0;
 }
 
-h3 {
-  margin-bottom: 5px;
+section p { font-size: 16px; }
+
+.intro-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
 }
 
-p, li {
-  font-size: 16px;
-}
-
-.tag {
+.action-link {
   display: inline-block;
-  background: #d7ebfa;
-  color: #07365d;
-  padding: 8px 14px;
-  margin: 5px;
-  border-radius: 5px;
+  background: #0879bd;
+  color: white;
+  text-decoration: none;
+  padding: 11px 19px;
+  border-radius: 6px;
   font-weight: bold;
-  font-size: 14px;
-  border: 1px solid #9ccdec;
 }
+
+.action-link:hover { background: #04568c; }
+
+.action-link.secondary {
+  background: transparent;
+  border: 2px solid white;
+}
+
+.action-link.secondary:hover { background: #075b91; }
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  background: #ffffff;
+  border: 1px solid #cbddeb;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(4,35,66,.09);
+  transition: transform .2s ease;
+}
+
+.project-card:hover { transform: translateY(-5px); }
+
+.project-heading {
+  background: linear-gradient(120deg, #06172c, #0879bd);
+  color: white;
+  padding: 23px;
+}
+
+.project-heading small {
+  color: #8edaff;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.project-heading h3 {
+  font-size: 19px;
+  line-height: 1.4;
+  margin-bottom: 0;
+}
+
+.project-body { padding: 23px; }
+
+.project-body p { color: #52657b; }
+
+.status {
+  display: inline-block;
+  background: #dff6e9;
+  color: #116b40;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.tags span {
+  background: #dcefff;
+  color: #07558a;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.view-all {
+  display: inline-block;
+  margin-top: 25px;
+  color: #0879bd;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.view-all:hover { text-decoration: underline; }
+
+.focus-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.focus-item {
+  background: #eaf4fc;
+  border: 1px solid #c9e2f5;
+  border-radius: 9px;
+  padding: 18px;
+}
+
+.focus-item h3 { color: #07558a; margin-top: 0; }
 
 footer {
-  background: #071b33;
+  background: #06172c;
   color: white;
   text-align: center;
-  padding: 25px;
-  border-top: 4px solid #1688d4;
+  padding: 28px;
+  border-top: 5px solid #1688d4;
 }
 
-@media (max-width: 600px) {
-  .hero h2 { font-size: 29px; }
-  section { padding: 22px; }
-  nav a { margin-right: 12px; }
+@media(max-width:650px) {
+  header { justify-content: center; }
+  nav { justify-content: center; }
+  .hero { padding: 55px 7%; }
+  .hero h1 { font-size: 34px; }
+  .hero h2 { font-size: 20px; }
+  .profile-photo { width: 190px; height: 190px; }
+  section { padding: 23px; }
 }
 </style>
 </head>
@@ -122,7 +268,7 @@ footer {
 <body>
 
 <header>
-  <h1>Samuel Azoriwu</h1>
+  <div class="logo">SAMUEL AZORIWU</div>
   <nav>
     <a href="index.html">Home</a>
     <a href="about.html">About</a>
@@ -130,108 +276,166 @@ footer {
     <a href="cybersecurity.html">Cybersecurity</a>
     <a href="education.html">Education</a>
     <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
     <a href="contact.html">Contact</a>
   </nav>
 </header>
 
 <div class="hero">
-  <h2>Cybersecurity & Information Security</h2>
-  <p>
-    Building on my cybersecurity education, internship experience,
-    and professional background in banking operations, risk awareness
-    and internal controls.
-  </p>
+  <div class="hero-inner">
+
+    <div class="hero-text">
+      <div class="eyebrow">Cybersecurity | Governance | Risk | Compliance</div>
+
+      <h1>Samuel Azoriwu</h1>
+
+      <h2>Cybersecurity & GRC Professional</h2>
+
+      <p>
+        Diploma-qualified in Cybersecurity, with completed internship
+        experience at SiberX and a professional background in banking
+        operations, risk awareness, compliance and internal controls.
+      </p>
+
+      <div class="intro-links">
+        <a class="action-link" href="projects.html">Explore My Projects</a>
+        <a class="action-link secondary" href="about.html">More About Me</a>
+      </div>
+    </div>
+
+    <img class="profile-photo"
+         src="profile.jpg"
+         alt="Samuel Azoriwu professional photograph">
+
+  </div>
 </div>
 
 <main>
 
 <section>
-<h2>My Cybersecurity Background</h2>
-<p>
-I hold a Diploma in Cybersecurity from ABM College, Canada,
-and have completed a cybersecurity internship with SiberX.
-Through my education and internship, I developed an understanding
-of cybersecurity principles, risk management, security frameworks
-and the importance of protecting organisational information.
-</p>
-<p>
-My previous experience in banking operations and inventory
-management has strengthened my understanding of operational
-controls, documentation, compliance and business processes.
-</p>
+  <h2>Welcome to My Professional Portfolio</h2>
+
+  <p>
+    I hold a Diploma in Cybersecurity from ABM College, Canada,
+    and have completed a cybersecurity internship with SiberX.
+    My professional experience in banking operations and inventory
+    management has also developed my understanding of operational
+    controls, compliance, documentation and business processes.
+  </p>
+
+  <p>
+    My interests include Governance, Risk and Compliance (GRC),
+    IT risk management, internal controls, information security
+    and network security. I am focused on connecting cybersecurity
+    principles with practical organisational and business needs.
+  </p>
 </section>
 
 <section>
-<h2>Areas of Focus</h2>
+  <h2>My Areas of Focus</h2>
 
-<h3>Governance, Risk & Compliance (GRC)</h3>
-<p>Understanding how organisations establish security policies,
-identify risks, maintain internal controls and support compliance.</p>
+  <div class="focus-grid">
+    <div class="focus-item">
+      <h3>GRC</h3>
+      <p>Governance, risk management, compliance and security controls.</p>
+    </div>
 
-<h3>IT Risk Management</h3>
-<p>Learning how to identify, assess, document and communicate
-technology-related risks and their potential business impact.</p>
+    <div class="focus-item">
+      <h3>IT Risk Management</h3>
+      <p>Understanding, assessing and documenting technology risks.</p>
+    </div>
 
-<h3>Information & Network Security</h3>
-<p>Developing knowledge of information protection, network security
-principles, access controls and secure technology practices.</p>
+    <div class="focus-item">
+      <h3>Information Security</h3>
+      <p>Information protection, access controls and security practices.</p>
+    </div>
 
-<h3>Security Awareness</h3>
-<p>Understanding how employee awareness, training and responsible
-technology use contribute to an organisation's security.</p>
-
-<h3>Third-Party & Supply Chain Risk</h3>
-<p>Exploring how organisations consider cybersecurity risks
-associated with vendors, suppliers and external service providers.</p>
+    <div class="focus-item">
+      <h3>Network Security</h3>
+      <p>Developing knowledge of network security principles and safeguards.</p>
+    </div>
+  </div>
 </section>
 
 <section>
-<h2>Frameworks & Security Concepts</h2>
-<p>My learning and internship work have introduced me to these
-cybersecurity frameworks and concepts:</p>
+  <h2>Featured Projects</h2>
 
-<span class="tag">NIST CSF 2.0</span>
-<span class="tag">CIS Controls</span>
-<span class="tag">Governance</span>
-<span class="tag">Risk Assessment</span>
-<span class="tag">Internal Controls</span>
-<span class="tag">Business Continuity</span>
-<span class="tag">Data Protection</span>
-<span class="tag">Vulnerability Management</span>
+  <p>Selected cybersecurity research and practical work.</p>
+
+  <div class="projects">
+
+    <article class="project-card">
+      <div class="project-heading">
+        <small>PROJECT 01 · RESEARCH</small>
+        <h3>Securing Canada's Critical Infrastructure: Lessons from the Operation – Defend the North ODTN 2025</h3>
+      </div>
+
+      <div class="project-body">
+        <span class="status">Completed</span>
+
+        <p>
+          A cybersecurity research white paper examining critical
+          infrastructure security and lessons from Operation
+          DEFEND THE NORTH (ODTN) 2025.
+        </p>
+
+        <div class="tags">
+          <span>Cybersecurity Research</span>
+          <span>Critical Infrastructure</span>
+          <span>Resilience</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-heading">
+        <small>PROJECT 02 · WEB DEVELOPMENT</small>
+        <h3>Personal Cybersecurity Portfolio Website</h3>
+      </div>
+
+      <div class="project-body">
+        <span class="status">Completed</span>
+
+        <p>
+          Designed and deployed a multi-page professional portfolio
+          to present my cybersecurity background, experience,
+          education, skills and projects.
+        </p>
+
+        <div class="tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>GitHub</span>
+          <span>GitHub Pages</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <a class="view-all" href="projects.html">View All Projects →</a>
 </section>
 
 <section>
-<h2>NIST Cybersecurity Framework 2.0</h2>
-<p>
-I have studied the six functions of the NIST Cybersecurity
-Framework 2.0 and how organisations use them to manage
-cybersecurity risks.
-</p>
-<ul>
-<li><strong>Govern:</strong> Establish cybersecurity strategy, policies and oversight.</li>
-<li><strong>Identify:</strong> Understand assets, systems and cybersecurity risks.</li>
-<li><strong>Protect:</strong> Put safeguards in place to reduce risk.</li>
-<li><strong>Detect:</strong> Recognise possible cybersecurity events.</li>
-<li><strong>Respond:</strong> Take appropriate action when an incident occurs.</li>
-<li><strong>Recover:</strong> Restore services and improve resilience after an incident.</li>
-</ul>
-</section>
+  <h2>Explore My Portfolio</h2>
+  <p>
+    Visit the different sections to learn more about my background,
+    professional experience, cybersecurity knowledge and practical work.
+  </p>
 
-<section>
-<h2>Professional Direction</h2>
-<p>
-I am interested in opportunities involving cybersecurity GRC,
-IT risk management, internal controls, information security
-and network security. My goal is to continue developing practical
-skills while connecting cybersecurity requirements with real
-organisational operations and business needs.
-</p>
+  <div class="intro-links">
+    <a class="action-link" href="experience.html">Professional Experience</a>
+    <a class="action-link" href="cybersecurity.html">Cybersecurity</a>
+    <a class="action-link" href="skills.html">My Skills</a>
+    <a class="action-link" href="contact.html">Contact Me</a>
+  </div>
 </section>
 
 </main>
 
 <footer>
-<p>Samuel Azoriwu | Cybersecurity & GRC</p>
+  <p>Samuel Azoriwu | Cybersecurity & GRC Portfolio</p>
+  <p>Halifax, Nova Scotia, Canada</p>
 </footer>
 
 </body>
