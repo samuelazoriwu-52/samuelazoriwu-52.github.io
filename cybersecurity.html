@@ -2,77 +2,123 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cybersecurity | Samuel Azoriwu</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f4f6fa;
-      color: #263238;
-      line-height: 1.7;
-    }
-    header {
-      background: #102a43;
-      color: white;
-      padding: 20px 8%;
-    }
-    header h1 {
-      margin: 0 0 12px;
-    }
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-right: 18px;
-      display: inline-block;
-      margin-bottom: 8px;
-    }
-    nav a:hover {
-      text-decoration: underline;
-    }
-    .hero {
-      background: linear-gradient(135deg, #102a43, #176b87);
-      color: white;
-      padding: 55px 8%;
-    }
-    .hero h2 {
-      font-size: 32px;
-      margin-top: 0;
-    }
-    main {
-      max-width: 1000px;
-      margin: 35px auto;
-      padding: 0 20px;
-    }
-    section {
-      background: white;
-      padding: 25px;
-      margin-bottom: 22px;
-      border-radius: 10px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-    }
-    h2, h3 {
-      color: #102a43;
-    }
-    .tag {
-      display: inline-block;
-      background: #e5eef5;
-      color: #102a43;
-      padding: 7px 12px;
-      margin: 5px;
-      border-radius: 20px;
-      font-size: 14px;
-    }
-    footer {
-      background: #102a43;
-      color: white;
-      text-align: center;
-      padding: 20px;
-      margin-top: 40px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cybersecurity | Samuel Azoriwu</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+  color: #202b38;
+  line-height: 1.8;
+}
+
+header {
+  background: #071b33;
+  color: white;
+  padding: 24px 8%;
+  border-bottom: 4px solid #1688d4;
+}
+
+header h1 {
+  margin: 0 0 15px;
+  font-size: 27px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+nav a:hover {
+  color: #53c8ff;
+}
+
+.hero {
+  background: linear-gradient(120deg, #071b33, #075b91);
+  color: white;
+  padding: 75px 8%;
+}
+
+.hero h2 {
+  font-size: 38px;
+  margin: 0 0 15px;
+}
+
+.hero p {
+  max-width: 750px;
+  font-size: 18px;
+  color: #e5f3ff;
+}
+
+main {
+  max-width: 1050px;
+  margin: 45px auto;
+  padding: 0 22px;
+}
+
+section {
+  background: #ffffff;
+  padding: 30px;
+  margin-bottom: 28px;
+  border-radius: 8px;
+  border-left: 5px solid #0879bd;
+  box-shadow: 0 4px 14px rgba(7,27,51,0.09);
+}
+
+h2, h3 {
+  color: #092d50;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+h3 {
+  margin-bottom: 5px;
+}
+
+p, li {
+  font-size: 16px;
+}
+
+.tag {
+  display: inline-block;
+  background: #d7ebfa;
+  color: #07365d;
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 14px;
+  border: 1px solid #9ccdec;
+}
+
+footer {
+  background: #071b33;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  border-top: 4px solid #1688d4;
+}
+
+@media (max-width: 600px) {
+  .hero h2 { font-size: 29px; }
+  section { padding: 22px; }
+  nav a { margin-right: 12px; }
+}
+</style>
 </head>
+
 <body>
 
 <header>
@@ -99,104 +145,93 @@
 
 <main>
 
-  <section>
-    <h2>My Cybersecurity Background</h2>
-    <p>
-      I hold a Diploma in Cybersecurity from ABM College, Canada,
-      and have completed a cybersecurity internship with SiberX.
-      Through my education and internship, I developed an understanding
-      of cybersecurity principles, risk management, security frameworks
-      and the importance of protecting organisational information.
-    </p>
-    <p>
-      My previous experience in banking operations and inventory
-      management has also strengthened my understanding of operational
-      controls, documentation, compliance and business processes.
-    </p>
-  </section>
+<section>
+<h2>My Cybersecurity Background</h2>
+<p>
+I hold a Diploma in Cybersecurity from ABM College, Canada,
+and have completed a cybersecurity internship with SiberX.
+Through my education and internship, I developed an understanding
+of cybersecurity principles, risk management, security frameworks
+and the importance of protecting organisational information.
+</p>
+<p>
+My previous experience in banking operations and inventory
+management has strengthened my understanding of operational
+controls, documentation, compliance and business processes.
+</p>
+</section>
 
-  <section>
-    <h2>Areas of Focus</h2>
+<section>
+<h2>Areas of Focus</h2>
 
-    <h3>Governance, Risk & Compliance (GRC)</h3>
-    <p>
-      Understanding how organisations establish security policies,
-      identify risks, maintain internal controls and support compliance.
-    </p>
+<h3>Governance, Risk & Compliance (GRC)</h3>
+<p>Understanding how organisations establish security policies,
+identify risks, maintain internal controls and support compliance.</p>
 
-    <h3>IT Risk Management</h3>
-    <p>
-      Learning how to identify, assess, document and communicate
-      technology-related risks and their potential business impact.
-    </p>
+<h3>IT Risk Management</h3>
+<p>Learning how to identify, assess, document and communicate
+technology-related risks and their potential business impact.</p>
 
-    <h3>Information & Network Security</h3>
-    <p>
-      Developing knowledge of information protection, network security
-      principles, access controls and secure technology practices.
-    </p>
+<h3>Information & Network Security</h3>
+<p>Developing knowledge of information protection, network security
+principles, access controls and secure technology practices.</p>
 
-    <h3>Security Awareness</h3>
-    <p>
-      Understanding how employee awareness, training and responsible
-      technology use contribute to an organisation's security.
-    </p>
+<h3>Security Awareness</h3>
+<p>Understanding how employee awareness, training and responsible
+technology use contribute to an organisation's security.</p>
 
-    <h3>Third-Party & Supply Chain Risk</h3>
-    <p>
-      Exploring how organisations consider cybersecurity risks
-      associated with vendors, suppliers and external service providers.
-    </p>
-  </section>
+<h3>Third-Party & Supply Chain Risk</h3>
+<p>Exploring how organisations consider cybersecurity risks
+associated with vendors, suppliers and external service providers.</p>
+</section>
 
-  <section>
-    <h2>Frameworks & Security Concepts</h2>
-    <p>
-      My learning and internship work have introduced me to the
-      following cybersecurity frameworks and concepts:
-    </p>
-    <span class="tag">NIST CSF 2.0</span>
-    <span class="tag">CIS Controls</span>
-    <span class="tag">Governance</span>
-    <span class="tag">Risk Assessment</span>
-    <span class="tag">Internal Controls</span>
-    <span class="tag">Business Continuity</span>
-    <span class="tag">Data Protection</span>
-    <span class="tag">Vulnerability Management</span>
-  </section>
+<section>
+<h2>Frameworks & Security Concepts</h2>
+<p>My learning and internship work have introduced me to these
+cybersecurity frameworks and concepts:</p>
 
-  <section>
-    <h2>NIST Cybersecurity Framework 2.0</h2>
-    <p>
-      I have studied the six functions of the NIST Cybersecurity
-      Framework 2.0 and how organisations use them to manage
-      cybersecurity risks.
-    </p>
-    <ul>
-      <li><strong>Govern:</strong> Establish cybersecurity strategy, policies and oversight.</li>
-      <li><strong>Identify:</strong> Understand assets, systems and cybersecurity risks.</li>
-      <li><strong>Protect:</strong> Put safeguards in place to reduce risk.</li>
-      <li><strong>Detect:</strong> Recognise possible cybersecurity events.</li>
-      <li><strong>Respond:</strong> Take appropriate action when an incident occurs.</li>
-      <li><strong>Recover:</strong> Restore services and improve resilience after an incident.</li>
-    </ul>
-  </section>
+<span class="tag">NIST CSF 2.0</span>
+<span class="tag">CIS Controls</span>
+<span class="tag">Governance</span>
+<span class="tag">Risk Assessment</span>
+<span class="tag">Internal Controls</span>
+<span class="tag">Business Continuity</span>
+<span class="tag">Data Protection</span>
+<span class="tag">Vulnerability Management</span>
+</section>
 
-  <section>
-    <h2>Professional Direction</h2>
-    <p>
-      I am interested in opportunities involving cybersecurity GRC,
-      IT risk management, internal controls, information security
-      and network security. My goal is to continue developing practical
-      skills while connecting cybersecurity requirements with real
-      organisational operations and business needs.
-    </p>
-  </section>
+<section>
+<h2>NIST Cybersecurity Framework 2.0</h2>
+<p>
+I have studied the six functions of the NIST Cybersecurity
+Framework 2.0 and how organisations use them to manage
+cybersecurity risks.
+</p>
+<ul>
+<li><strong>Govern:</strong> Establish cybersecurity strategy, policies and oversight.</li>
+<li><strong>Identify:</strong> Understand assets, systems and cybersecurity risks.</li>
+<li><strong>Protect:</strong> Put safeguards in place to reduce risk.</li>
+<li><strong>Detect:</strong> Recognise possible cybersecurity events.</li>
+<li><strong>Respond:</strong> Take appropriate action when an incident occurs.</li>
+<li><strong>Recover:</strong> Restore services and improve resilience after an incident.</li>
+</ul>
+</section>
+
+<section>
+<h2>Professional Direction</h2>
+<p>
+I am interested in opportunities involving cybersecurity GRC,
+IT risk management, internal controls, information security
+and network security. My goal is to continue developing practical
+skills while connecting cybersecurity requirements with real
+organisational operations and business needs.
+</p>
+</section>
 
 </main>
 
 <footer>
-  <p>Samuel Azoriwu | Cybersecurity & GRC</p>
+<p>Samuel Azoriwu | Cybersecurity & GRC</p>
 </footer>
 
 </body>
