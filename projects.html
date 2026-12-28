@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Samuel Azoriwu</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f6fb;
+  color: #172b45;
+  line-height: 1.7;
+}
+header {
+  background: #06172c;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo { color: white; font-size: 21px; font-weight: bold; }
+nav { display: flex; flex-wrap: wrap; gap: 16px; }
+nav a {
+  color: #dcecff;
+  text-decoration: none;
+  font-size: 14px;
+}
+nav a:hover { color: #43b7ff; }
+.hero {
+  background: linear-gradient(120deg, #06172c, #075b91);
+  color: white;
+  padding: 75px 8%;
+  text-align: center;
+}
+.hero .eyebrow {
+  color: #69c8ff;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.hero h1 { font-size: 42px; margin: 12px 0; }
+.hero p { max-width: 680px; margin: auto; color: #e0efff; }
+main { max-width: 1100px; margin: 55px auto; padding: 0 22px; }
+.section-heading { margin-bottom: 25px; }
+.section-heading h2 { font-size: 27px; color: #071d38; }
+.section-heading p { color: #61748b; }
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+.project-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #d8e5f1;
+  box-shadow: 0 9px 25px rgba(12, 39, 68, 0.09);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(12, 39, 68, 0.14);
+}
+.card-top {
+  background: linear-gradient(120deg, #092644, #0879b7);
+  color: white;
+  padding: 25px;
+}
+.number { color: #75d0ff; font-size: 13px; letter-spacing: 2px; }
+.card-top h3 { font-size: 21px; line-height: 1.4; margin-top: 10px; }
+.card-content { padding: 25px; }
+.status {
+  display: inline-block;
+  background: #e3f7ed;
+  color: #137547;
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 14px;
+}
+.card-content p { color: #52657b; font-size: 15px; }
+.card-content h4 { margin: 19px 0 8px; color: #102e50; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.tags span {
+  background: #eaf3fb;
+  color: #075b91;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.next {
+  margin-top: 45px;
+  padding: 28px;
+  border-left: 5px solid #0784c7;
+  background: #e5f2fc;
+  border-radius: 10px;
+}
+.next h3 { color: #092644; margin-bottom: 8px; }
+.next p { color: #52657b; }
+footer {
+  background: #06172c;
+  color: #c9d9e9;
+  text-align: center;
+  padding: 25px;
+  margin-top: 65px;
+  font-size: 13px;
+}
+@media(max-width:600px) {
+  .hero h1 { font-size: 32px; }
+  header { justify-content: center; }
+  nav { justify-content: center; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">SAMUEL AZORIWU</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="experience.html">Experience</a>
+    <a href="cybersecurity.html">Cybersecurity</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">Practical Work & Research</div>
+  <h1>My Projects</h1>
+  <p>
+    A collection of cybersecurity research, practical learning and
+    professional work demonstrating my interest in information security,
+    risk management and technology.
+  </p>
+</section>
+
+<main>
+  <div class="section-heading">
+    <h2>Featured Projects</h2>
+    <p>Completed work and practical experience.</p>
+  </div>
+
+  <div class="projects">
+
+    <article class="project-card">
+      <div class="card-top">
+        <div class="number">PROJECT 01 · RESEARCH</div>
+        <h3>Securing Canada's Critical Infrastructure: Lessons from the Operation – Defend the North ODTN 2025</h3>
+      </div>
+      <div class="card-content">
+        <span class="status">Completed</span>
+        <p>
+          A cybersecurity research white paper examining critical
+          infrastructure security and lessons from Operation DEFEND
+          THE NORTH (ODTN) 2025.
+        </p>
+        <h4>Project Focus</h4>
+        <p>
+          Research into cybersecurity risks, preparedness and resilience
+          considerations for Canada's critical infrastructure.
+        </p>
+        <div class="tags">
+          <span>Cybersecurity Research</span>
+          <span>Critical Infrastructure</span>
+          <span>Security Awareness</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="card-top">
+        <div class="number">PROJECT 02 · WEB DEVELOPMENT</div>
+        <h3>Personal Cybersecurity Portfolio Website</h3>
+      </div>
+      <div class="card-content">
+        <span class="status">Completed</span>
+        <p>
+          Designed and deployed a personal professional portfolio
+          to present my cybersecurity background, experience,
+          education, skills and projects.
+        </p>
+        <h4>What I Built</h4>
+        <p>
+          A multi-page website with separate sections, organised
+          navigation and a responsive layout, published online
+          using GitHub Pages.
+        </p>
+        <div class="tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>GitHub</span>
+          <span>GitHub Pages</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <section class="next">
+    <h3>What's Next?</h3>
+    <p>
+      I am continuing to develop practical cybersecurity and GRC
+      projects, including NIST CSF 2.0 risk assessment, cybersecurity
+      risk documentation and security control reviews. New projects
+      will be added as they are completed.
+    </p>
+  </section>
+</main>
+
+<footer>
+  © 2026 Samuel Azoriwu | Cybersecurity & GRC Portfolio
+</footer>
+
+</body>
+</html>
