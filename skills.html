@@ -5,24 +5,29 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Skills | Samuel Azoriwu</title>
+
 <style>
 * { box-sizing: border-box; }
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #eef2f7;
-  color: #202b38;
+  background: #eaf1f8;
+  color: #172b40;
   line-height: 1.8;
 }
+
 header {
-  background: #071b33;
+  background: #04152b;
   color: white;
   padding: 24px 8%;
-  border-bottom: 4px solid #1688d4;
+  border-bottom: 4px solid #16a5f5;
 }
+
 header h1 { margin: 0 0 15px; }
+
 nav a {
-  color: white;
+  color: #ffffff;
   text-decoration: none;
   margin-right: 20px;
   font-size: 14px;
@@ -30,55 +35,103 @@ nav a {
   display: inline-block;
   margin-bottom: 8px;
 }
+
 nav a:hover { color: #53c8ff; }
+
 .hero {
-  background: linear-gradient(120deg, #071b33, #075b91);
+  background: linear-gradient(120deg, #04152b, #075b91);
   color: white;
-  padding: 65px 8%;
+  padding: 70px 8%;
+  border-bottom: 5px solid #16a5f5;
 }
-.hero h2 { font-size: 36px; margin: 0 0 10px; }
+
+.hero h2 {
+  color: white;
+  font-size: 38px;
+  margin: 0 0 12px;
+}
+
+.hero p {
+  color: #e4f3ff;
+  max-width: 720px;
+  font-size: 17px;
+}
+
 main {
-  max-width: 1050px;
+  max-width: 1100px;
   margin: 45px auto;
   padding: 0 22px;
 }
+
 section {
-  background: white;
-  padding: 30px;
-  margin-bottom: 28px;
-  border-radius: 8px;
-  border-left: 5px solid #0879bd;
-  box-shadow: 0 4px 14px rgba(7,27,51,0.09);
+  background: #ffffff;
+  padding: 32px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  border-left: 6px solid #0879bd;
+  box-shadow: 0 6px 20px rgba(4,21,43,0.10);
 }
-h2, h3 { color: #092d50; }
-h2 { margin-top: 0; }
+
+section h2 {
+  color: #062b50;
+  margin-top: 0;
+  margin-bottom: 22px;
+  font-size: 25px;
+}
+
 .skill-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 15px;
+  gap: 16px;
 }
+
 .skill {
-  background: #e3f1fb;
-  border: 1px solid #b8d9ef;
-  border-radius: 6px;
-  padding: 15px;
-  color: #07365d;
+  background: #075b91;
+  border: 1px solid #1688d4;
+  border-radius: 8px;
+  padding: 16px;
+  color: #ffffff;
   font-weight: bold;
+  line-height: 1.5;
+  transition: 0.25s ease;
 }
+
+.skill:hover {
+  background: #04152b;
+  border-color: #16a5f5;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 14px rgba(4,21,43,0.18);
+}
+
+.approach {
+  background: #e7f3fc;
+  border-left-color: #16a5f5;
+}
+
+.approach p {
+  color: #183b58;
+  font-size: 16px;
+}
+
 footer {
-  background: #071b33;
-  color: white;
+  background: #04152b;
+  color: #ffffff;
   text-align: center;
-  padding: 25px;
-  border-top: 4px solid #1688d4;
+  padding: 28px;
+  border-top: 5px solid #16a5f5;
 }
+
+footer p { margin: 0; }
+
 @media(max-width:600px) {
-  .hero h2 { font-size: 28px; }
+  .hero { padding: 48px 7%; }
+  .hero h2 { font-size: 29px; }
   section { padding: 22px; }
   nav a { margin-right: 12px; }
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -90,6 +143,7 @@ footer {
 <a href="cybersecurity.html">Cybersecurity</a>
 <a href="education.html">Education</a>
 <a href="skills.html">Skills</a>
+<a href="projects.html">Projects</a>
 <a href="contact.html">Contact</a>
 </nav>
 </header>
@@ -162,7 +216,7 @@ risk awareness and business support capabilities.
 </div>
 </section>
 
-<section>
+<section class="approach">
 <h2>My Professional Approach</h2>
 <p>
 I bring together experience in regulated banking environments,
