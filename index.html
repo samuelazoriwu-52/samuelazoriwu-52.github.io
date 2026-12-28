@@ -6,394 +6,76 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Samuel Azoriwu | Professional Portfolio</title>
 <style>
-:root {
-  --navy: #10243a;
-  --blue: #245b86;
-  --light: #f3f6fa;
-  --text: #263445;
-  --muted: #68788a;
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background: var(--light);
-  color: var(--text);
-  line-height: 1.7;
-}
-header {
-  background: var(--navy);
-  color: white;
-  padding: 22px 7%;
-}
-.header-inner {
-  max-width: 1150px;
-  margin: auto;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-.brand { font-size: 21px; font-weight: bold; }
-nav { display: flex; flex-wrap: wrap; gap: 7px; }
-nav button {
-  background: transparent;
-  color: white;
-  border: 0;
-  padding: 9px 12px;
-  cursor: pointer;
-  font-size: 14px;
-  border-radius: 5px;
-}
-nav button:hover, nav button.active { background: var(--blue); }
-main {
-  max-width: 1050px;
-  margin: 38px auto;
-  padding: 0 22px;
-}
-.page { display: none; }
-.page.active { display: block; }
-.hero {
-  background: white;
-  border-radius: 14px;
-  padding: 45px;
-  display: flex;
-  align-items: center;
-  gap: 38px;
-  box-shadow: 0 5px 22px #172b3d0d;
-}
-.hero img {
-  width: 205px;
-  height: 230px;
-  object-fit: cover;
-  border-radius: 12px;
-  border: 4px solid #e6edf4;
-}
-h1 { color: var(--navy); font-size: 35px; line-height: 1.2; }
-h2 { color: var(--navy); margin-top: 0; }
-h3 { color: var(--blue); }
-.subtitle { color: var(--blue); font-weight: bold; }
-.card {
-  background: white;
-  padding: 27px 30px;
-  border-radius: 12px;
-  margin-bottom: 20px;
-  box-shadow: 0 4px 18px #172b3d0a;
-}
-.date { color: var(--muted); font-size: 14px; }
-.tags { display: flex; flex-wrap: wrap; gap: 10px; }
-.tag {
-  background: #e8f0f7;
-  color: var(--navy);
-  padding: 8px 13px;
-  border-radius: 20px;
-  font-size: 14px;
-}
-a { color: var(--blue); font-weight: bold; }
-.button {
-  display: inline-block;
-  background: var(--blue);
-  color: white;
-  padding: 11px 19px;
-  border-radius: 6px;
-  text-decoration: none;
-  margin-top: 12px;
-}
-footer {
-  text-align: center;
-  background: var(--navy);
-  color: #dce5ed;
-  padding: 22px;
-  margin-top: 55px;
-  font-size: 14px;
-}
-@media(max-width:700px) {
-  .hero { flex-direction: column; text-align: center; padding: 28px; }
-  .hero img { width: 180px; height: 200px; }
-  h1 { font-size: 29px; }
-  .header-inner { justify-content: center; }
-  nav { justify-content: center; }
-  nav button { padding: 8px; }
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f7fb;color:#263449;line-height:1.7}
+header{background:#102b4e;color:white;padding:18px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:21px;font-weight:bold}
+nav{display:flex;flex-wrap:wrap;gap:17px}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{text-decoration:underline}
+.hero{background:linear-gradient(120deg,#102b4e,#1c527c);color:white;padding:65px 8%;display:flex;align-items:center;justify-content:center;gap:45px;flex-wrap:wrap}
+.hero img{width:210px;height:210px;object-fit:cover;border-radius:50%;border:5px solid white}
+.intro{max-width:570px}
+.intro h1{font-size:38px;margin-bottom:10px}
+.intro p{color:#e0eaf5;margin:8px 0}
+main{max-width:1050px;margin:35px auto;padding:0 20px}
+section{background:white;padding:28px;margin-bottom:22px;border-radius:10px;box-shadow:0 3px 12px #0000000a}
+h2{color:#102b4e;margin-bottom:12px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.links a{display:block;background:#e8f0fa;padding:18px;border-radius:8px;color:#183b63;text-decoration:none;font-weight:bold}
+.links a:hover{background:#d7e6f7}
+footer{background:#102b4e;color:white;text-align:center;padding:22px}
+@media(max-width:600px){.intro h1{font-size:29px}header{justify-content:center}.hero{text-align:center}}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="header-inner">
-    <div class="brand">SAMUEL AZORIWU</div>
-    <nav aria-label="Main navigation">
-      <button class="active" data-page="home">Home</button>
-      <button data-page="about">About</button>
-      <button data-page="experience">Experience</button>
-      <button data-page="education">Education</button>
-      <button data-page="cybersecurity">Cybersecurity</button>
-      <button data-page="skills">Skills</button>
-      <button data-page="contact">Contact</button>
-    </nav>
-  </div>
+<div class="logo">SAMUEL AZORIWU</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="experience.html">Experience</a>
+<a href="cybersecurity.html">Cybersecurity</a>
+<a href="education.html">Education</a>
+<a href="skills.html">Skills</a>
+<a href="contact.html">Contact</a>
+</nav>
 </header>
 
+<div class="hero">
+<img src="profile.jpg" alt="Professional photograph of Samuel Azoriwu">
+<div class="intro">
+<h1>Samuel Azoriwu</h1>
+<p><strong>Cybersecurity &amp; GRC | IT Risk Management | Banking &amp; Operations</strong></p>
+<p>Cybersecurity Intern at SiberX</p>
+<p>Combining banking and operational experience with developing technical knowledge in cybersecurity, risk management and information security.</p>
+</div>
+</div>
+
 <main>
-
-<section id="home" class="page active">
-  <div class="hero">
-    <img src="profile.jpg" alt="Professional photograph of Samuel Azoriwu">
-    <div>
-      <p class="subtitle">WELCOME TO MY PROFESSIONAL PORTFOLIO</p>
-      <h1>Samuel Azoriwu</h1>
-      <h3>Banking & Operations Professional | Cybersecurity Intern | Aspiring GRC Analyst</h3>
-      <p>
-        Bringing together experience in banking, business operations,
-        customer service and a growing interest in cybersecurity,
-        risk management and information security.
-      </p>
-      <button class="button" onclick="showPage('about')">Discover My Journey</button>
-    </div>
-  </div>
-  <div class="card" style="margin-top:24px">
-    <h2>Professional Focus</h2>
-    <p>
-      My career journey combines a background in financial services and
-      operations with ongoing cybersecurity studies and practical learning.
-      I am particularly interested in Governance, Risk and Compliance (GRC),
-      IT risk management, internal controls and information security.
-    </p>
-  </div>
+<section>
+<h2>Welcome to My Professional Portfolio</h2>
+<p>Welcome. This portfolio presents my professional background, education, experience and continuing development in cybersecurity, Governance, Risk and Compliance (GRC), IT risk management and information security.</p>
+<p>Explore the pages below to learn more about my professional journey and areas of interest.</p>
 </section>
 
-<section id="about" class="page">
-  <div class="card">
-    <h2>About Me</h2>
-    <p>
-      I am a banking and operations professional with experience in financial
-      services, branch operations, customer relationship management,
-      operational controls and process improvement.
-    </p>
-    <p>
-      My professional background has given me practical exposure to banking
-      procedures, risk awareness, compliance, documentation and the importance
-      of protecting customer and financial information.
-    </p>
-    <p>
-      I hold a Bachelor's degree in Industrial Relations and Personnel
-      Management and am currently studying Cybersecurity at ABM College
-      in Canada. I am also undertaking a remote cybersecurity internship
-      with SiberX, where I am developing my understanding of cybersecurity
-      principles and practices.
-    </p>
-    <p>
-      My career interests are focused on Governance, Risk and Compliance
-      (GRC), IT risk management, internal controls and information security
-      frameworks.
-    </p>
-    <p>
-      My goal is to combine my banking and operations experience with my
-      developing cybersecurity knowledge to contribute to stronger
-      organisational security and risk management.
-    </p>
-  </div>
+<section>
+<h2>Explore My Portfolio</h2>
+<div class="links">
+<a href="about.html">About Me →</a>
+<a href="experience.html">Professional Experience →</a>
+<a href="cybersecurity.html">Cybersecurity &amp; GRC →</a>
+<a href="education.html">Education &amp; Development →</a>
+<a href="skills.html">Core Skills →</a>
+<a href="contact.html">Contact Me →</a>
+</div>
 </section>
-
-<section id="experience" class="page">
-  <h2>Professional Experience</h2>
-
-  <div class="card">
-    <h3>Inventory Support — Novexco (Hamster)</h3>
-    <p class="date">September 2026 – Present | Canada</p>
-    <p>Supporting inventory and materials operations, maintaining accurate records and assisting with day-to-day stock processes.</p>
-  </div>
-
-  <div class="card">
-    <h3>Inventory Support — Leonardo DRS</h3>
-    <p class="date">March 2026 – June 2026 | Canada</p>
-    <p>Supported inventory and materials activities, record keeping, stock accuracy and coordination with operational teams.</p>
-  </div>
-
-  <div class="card">
-    <h3>Educational Program Assistant — HRCE</h3>
-    <p class="date">December 2025 – February 2026 | Canada</p>
-    <p>Supported students and educational staff while helping maintain a safe, organised and supportive learning environment.</p>
-  </div>
-
-  <div class="card">
-    <h3>School Bus Monitor — Special Needs Bus, STC</h3>
-    <p class="date">September 2025 – November 2025 | Canada</p>
-    <p>Supported student safety during transportation and assisted with student supervision and communication.</p>
-  </div>
-
-  <div class="card">
-    <h3>Head of Operations — Access Bank</h3>
-    <p class="date">February 2023 – July 2025 | Nigeria</p>
-    <p>Oversaw branch operations, supported service delivery, coordinated operational activities and maintained attention to procedures, controls and customer service.</p>
-  </div>
-
-  <div class="card">
-    <h3>United Bank for Africa (UBA)</h3>
-    <p class="date">September 2018 – January 2023 | Nigeria</p>
-    <p>Worked across customer service, loans and SME marketing functions, supporting customer relationships, banking services and financial operations.</p>
-  </div>
-</section>
-
-<section id="education" class="page">
-  <h2>Education & Professional Development</h2>
-
-  <div class="card">
-    <h3>Cybersecurity Studies — ABM College</h3>
-    <p class="date">September 2025 – January 2027 | In Progress</p>
-    <p>Developing foundational knowledge in cybersecurity, information security, networking and related technical concepts.</p>
-  </div>
-
-  <div class="card">
-    <h3>BSc, Industrial Relations and Personnel Management</h3>
-    <p>Michael Okpara University of Agriculture</p>
-    <p class="date">October 2012 – August 2016</p>
-  </div>
-
-  <div class="card">
-    <h3>Additional Professional Development</h3>
-    <p>Professional learning and training in areas including:</p>
-    <ul>
-      <li>Human Resource Management</li>
-      <li>HR Analytics</li>
-      <li>Diversity and Inclusion</li>
-      <li>Workplace Investigations</li>
-      <li>First Aid and CPR</li>
-      <li>WHMIS</li>
-      <li>Workplace Harassment Prevention</li>
-    </ul>
-  </div>
-</section>
-
-<section id="cybersecurity" class="page">
-  <h2>My Cybersecurity Journey</h2>
-
-  <div class="card">
-    <h3>Developing a Career in Cybersecurity</h3>
-    <p>
-      I am building on my professional experience in banking and operations
-      as I transition into cybersecurity. My particular interest is in
-      Governance, Risk and Compliance (GRC), where business processes,
-      technology, risk awareness and security controls come together.
-    </p>
-  </div>
-
-  <div class="card">
-    <h3>Cybersecurity Internship — SiberX</h3>
-    <p class="date">Remote | In Progress</p>
-    <p>
-      Participating in cybersecurity learning and internship activities
-      to strengthen my understanding of security concepts, frameworks
-      and professional practices.
-    </p>
-  </div>
-
-  <div class="card">
-    <h3>Areas of Learning and Interest</h3>
-    <ul>
-      <li>NIST Cybersecurity Framework (CSF) 2.0</li>
-      <li>Governance, Risk and Compliance (GRC)</li>
-      <li>IT risk management and internal controls</li>
-      <li>Networking fundamentals</li>
-      <li>Linux and Windows environments</li>
-      <li>Information security principles</li>
-      <li>Cybersecurity policies and risk awareness</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h3>Career Direction</h3>
-    <p>
-      My goal is to develop the knowledge and practical experience needed
-      to contribute to cybersecurity governance, risk assessment,
-      compliance and information security initiatives.
-    </p>
-  </div>
-</section>
-
-<section id="skills" class="page">
-  <h2>Core Skills</h2>
-
-  <div class="card">
-    <h3>Banking & Operations</h3>
-    <div class="tags">
-      <span class="tag">Banking Operations</span>
-      <span class="tag">Customer Service</span>
-      <span class="tag">Loans Administration</span>
-      <span class="tag">SME Banking</span>
-      <span class="tag">Operational Controls</span>
-      <span class="tag">Documentation</span>
-      <span class="tag">Process Coordination</span>
-    </div>
-  </div>
-
-  <div class="card">
-    <h3>Cybersecurity & Risk</h3>
-    <div class="tags">
-      <span class="tag">GRC Fundamentals</span>
-      <span class="tag">Risk Awareness</span>
-      <span class="tag">NIST CSF 2.0 Learning</span>
-      <span class="tag">Information Security</span>
-      <span class="tag">Networking Fundamentals</span>
-      <span class="tag">Security Controls</span>
-    </div>
-  </div>
-
-  <div class="card">
-    <h3>Professional Skills</h3>
-    <div class="tags">
-      <span class="tag">Communication</span>
-      <span class="tag">Problem Solving</span>
-      <span class="tag">Team Collaboration</span>
-      <span class="tag">Record Keeping</span>
-      <span class="tag">Attention to Detail</span>
-      <span class="tag">Organisation</span>
-      <span class="tag">Customer Relations</span>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="page">
-  <div class="card">
-    <h2>Contact Me</h2>
-    <p>
-      I welcome opportunities to connect with professionals in
-      cybersecurity, Governance, Risk and Compliance, IT risk,
-      banking and business operations.
-    </p>
-    <p>Let's connect and exchange ideas.</p>
-    <a class="button" href="https://www.linkedin.com/in/samuel-azoriwu/" target="_blank" rel="noopener noreferrer">
-      Connect with me on LinkedIn
-    </a>
-  </div>
-</section>
-
 </main>
 
 <footer>
-  <p>© 2026 Samuel Azoriwu | Professional Portfolio</p>
-  <p>Banking • Operations • Cybersecurity • GRC</p>
+<p>© 2026 Samuel Azoriwu | Professional Portfolio</p>
 </footer>
-
-<script>
-function showPage(pageId) {
-  document.querySelectorAll('.page').forEach(page => {
-    page.classList.remove('active');
-  });
-
-  document.querySelectorAll('nav button').forEach(button => {
-    button.classList.toggle('active', button.dataset.page === pageId);
-  });
-
-  document.getElementById(pageId).classList.add('active');
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}
-
-document.querySelectorAll('nav button').forEach(button => {
-  button.addEventListener('click', () => showPage(button.dataset.page));
-});
-</script>
 
 </body>
 </html>
