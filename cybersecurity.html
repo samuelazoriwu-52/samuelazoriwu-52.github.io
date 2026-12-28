@@ -5,142 +5,99 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cybersecurity | Samuel Azoriwu</title>
-
 <style>
 * { box-sizing: border-box; }
-
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #eef2f7;
-  color: #202b38;
+  background: #eaf1f8;
+  color: #172b45;
   line-height: 1.8;
 }
-
 header {
-  background: #071b33;
+  background: #04152b;
   color: white;
   padding: 24px 8%;
-  border-bottom: 4px solid #1688d4;
+  border-bottom: 5px solid #16a5f5;
 }
-
-header h1 {
-  margin: 0 0 15px;
-  font-size: 27px;
-}
-
+header h1 { margin: 0 0 15px; font-size: 28px; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; }
 nav a {
-  color: #ffffff;
+  color: #fff;
   text-decoration: none;
-  margin-right: 20px;
   font-size: 14px;
   font-weight: bold;
-  display: inline-block;
-  margin-bottom: 8px;
 }
-
-nav a:hover {
-  color: #53c8ff;
-}
-
+nav a:hover { color: #59caff; }
 .hero {
-  background: linear-gradient(120deg, #071b33, #075b91);
+  background: linear-gradient(125deg, #04152b 0%, #075b91 65%, #087fc0 100%);
   color: white;
-  padding: 75px 8%;
+  padding: 85px 8%;
+  border-bottom: 5px solid #16a5f5;
 }
-
-.hero h2 {
-  font-size: 38px;
-  margin: 0 0 15px;
-}
-
-.hero p {
-  max-width: 750px;
-  font-size: 18px;
-  color: #e5f3ff;
-}
-
-main {
-  max-width: 1050px;
-  margin: 45px auto;
-  padding: 0 22px;
-}
-
+.hero h2 { color: white; font-size: 40px; margin: 0 0 15px; }
+.hero p { max-width: 750px; font-size: 18px; color: #fff; }
+main { max-width: 1100px; margin: 50px auto; padding: 0 22px; }
 section {
-  background: #ffffff;
-  padding: 30px;
+  background: #fff;
+  padding: 32px;
   margin-bottom: 28px;
-  border-radius: 8px;
-  border-left: 5px solid #0879bd;
-  box-shadow: 0 4px 14px rgba(7,27,51,0.09);
+  border-radius: 12px;
+  border: 1px solid #c8dced;
+  border-left: 6px solid #078bd1;
+  box-shadow: 0 7px 22px rgba(4, 35, 66, .10);
 }
-
-h2, h3 {
-  color: #092d50;
-}
-
-h2 {
-  margin-top: 0;
-}
-
-h3 {
-  margin-bottom: 5px;
-}
-
-p, li {
-  font-size: 16px;
-}
-
+h2, h3 { color: #07345c; }
+h2 { margin-top: 0; font-size: 25px; }
+h3 { margin-bottom: 5px; font-size: 18px; }
+p, li { font-size: 16px; }
 .tag {
   display: inline-block;
-  background: #d7ebfa;
-  color: #07365d;
-  padding: 8px 14px;
+  background: #d9efff;
+  color: #034b7b;
+  padding: 9px 15px;
   margin: 5px;
-  border-radius: 5px;
+  border-radius: 6px;
   font-weight: bold;
   font-size: 14px;
-  border: 1px solid #9ccdec;
+  border: 1px solid #91cbed;
 }
-
 footer {
-  background: #071b33;
+  background: #04152b;
   color: white;
   text-align: center;
-  padding: 25px;
-  border-top: 4px solid #1688d4;
+  padding: 27px;
+  border-top: 5px solid #16a5f5;
 }
-
-@media (max-width: 600px) {
-  .hero h2 { font-size: 29px; }
+@media(max-width:600px) {
+  .hero h2 { font-size: 30px; }
   section { padding: 22px; }
-  nav a { margin-right: 12px; }
 }
 </style>
 </head>
-
 <body>
 
 <header>
-  <h1>Samuel Azoriwu</h1>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="experience.html">Experience</a>
-    <a href="cybersecurity.html">Cybersecurity</a>
-    <a href="education.html">Education</a>
-    <a href="skills.html">Skills</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+<h1>Samuel Azoriwu</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="experience.html">Experience</a>
+<a href="cybersecurity.html">Cybersecurity</a>
+<a href="education.html">Education</a>
+<a href="skills.html">Skills</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+</nav>
 </header>
 
 <div class="hero">
-  <h2>Cybersecurity & Information Security</h2>
-  <p>
-    Building on my cybersecurity education, internship experience,
-    and professional background in banking operations, risk awareness
-    and internal controls.
-  </p>
+<h2>Cybersecurity & Information Security</h2>
+<p>
+Building on my cybersecurity education, completed internship
+experience and professional background in banking operations,
+risk awareness and internal controls.
+</p>
 </div>
 
 <main>
@@ -163,23 +120,18 @@ controls, documentation, compliance and business processes.
 
 <section>
 <h2>Areas of Focus</h2>
-
 <h3>Governance, Risk & Compliance (GRC)</h3>
 <p>Understanding how organisations establish security policies,
 identify risks, maintain internal controls and support compliance.</p>
-
 <h3>IT Risk Management</h3>
 <p>Learning how to identify, assess, document and communicate
 technology-related risks and their potential business impact.</p>
-
 <h3>Information & Network Security</h3>
 <p>Developing knowledge of information protection, network security
 principles, access controls and secure technology practices.</p>
-
 <h3>Security Awareness</h3>
 <p>Understanding how employee awareness, training and responsible
 technology use contribute to an organisation's security.</p>
-
 <h3>Third-Party & Supply Chain Risk</h3>
 <p>Exploring how organisations consider cybersecurity risks
 associated with vendors, suppliers and external service providers.</p>
@@ -189,7 +141,6 @@ associated with vendors, suppliers and external service providers.</p>
 <h2>Frameworks & Security Concepts</h2>
 <p>My learning and internship work have introduced me to these
 cybersecurity frameworks and concepts:</p>
-
 <span class="tag">NIST CSF 2.0</span>
 <span class="tag">CIS Controls</span>
 <span class="tag">Governance</span>
@@ -229,10 +180,8 @@ organisational operations and business needs.
 </section>
 
 </main>
-
 <footer>
 <p>Samuel Azoriwu | Cybersecurity & GRC</p>
 </footer>
-
 </body>
 </html>
